@@ -43,7 +43,7 @@ export function Hero() {
           alt="Abstract Texture" 
           className="w-full h-full object-cover object-center grayscale contrast-125"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
       </motion.div>
     </section>
   );
