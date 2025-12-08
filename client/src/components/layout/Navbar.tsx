@@ -15,21 +15,31 @@ export function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5 }}
-      className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 border-b border-black/5 dark:border-white/5 bg-white/80 dark:bg-black/80 backdrop-blur-md"
+      className="fixed top-0 left-0 right-0 z-50 px-6 py-6 md:py-8 bg-background/80 backdrop-blur-md"
     >
-      <Link href="/">
-        <a className="text-xl font-bold tracking-tighter font-display text-foreground hover:opacity-80 transition-opacity">
-          WORLD OPERATORS
-        </a>
-      </Link>
+      <div className="container mx-auto flex items-center justify-between">
+        <Link href="/">
+          <a className="text-2xl md:text-3xl font-bold tracking-widest font-display text-foreground uppercase hover:opacity-70 transition-opacity">
+            World Operators
+          </a>
+        </Link>
 
-      <Button 
-        onClick={scrollToContact}
-        variant="outline" 
-        className="hidden sm:flex border-primary/20 hover:bg-primary/5 hover:text-primary transition-all rounded-full"
-      >
-        Get in Touch
-      </Button>
+        <div className="flex items-center gap-8">
+          <button 
+            onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
+            className="hidden md:block text-sm font-medium tracking-widest uppercase hover:text-muted-foreground transition-colors"
+          >
+            Expertise
+          </button>
+          
+          <button 
+            onClick={scrollToContact}
+            className="text-sm font-medium tracking-widest uppercase hover:text-muted-foreground transition-colors"
+          >
+            Contact
+          </button>
+        </div>
+      </div>
     </motion.nav>
   );
 }
