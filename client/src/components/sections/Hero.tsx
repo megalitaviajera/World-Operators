@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBg from "@assets/generated_images/abstract_digital_network_background_for_hero_section.png";
+import heroBg from "@assets/generated_images/neutral_minimal_architectural_texture_for_hero_background.png";
 
 export function Hero() {
   const scrollToServices = () => {
@@ -17,10 +17,10 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroBg} 
-          alt="Digital Network Background" 
-          className="w-full h-full object-cover opacity-60"
+          alt="Abstract Architecture" 
+          className="w-full h-full object-cover opacity-90"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/50 to-background" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/60 via-white/20 to-white dark:from-black/60 dark:via-black/20 dark:to-black" />
       </div>
 
       {/* Content */}
@@ -30,14 +30,14 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <span className="inline-block py-1 px-3 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-6">
+          <span className="inline-block py-1 px-3 rounded-full bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-foreground text-sm font-medium mb-6 backdrop-blur-sm">
             Oakland • San Francisco • Silicon Valley
           </span>
-          <h1 className="text-5xl md:text-7xl font-bold font-display tracking-tight mb-6 leading-tight">
+          <h1 className="text-5xl md:text-7xl font-bold font-display tracking-tight mb-6 leading-tight text-foreground">
             Bridging the <span className="text-gradient-primary">Physical</span> <br />
             and <span className="text-gradient-primary">Digital</span> Worlds
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed font-light">
             We provide elite brand ambassador services for Crypto & AI pioneers and deploy smart vending solutions for modern spaces.
           </p>
           
@@ -45,7 +45,7 @@ export function Hero() {
             <Button 
               size="lg" 
               onClick={scrollToServices}
-              className="bg-white text-black hover:bg-gray-200 min-w-[160px] h-12 text-base font-medium"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 min-w-[160px] h-12 text-base font-medium rounded-full"
             >
               Our Services
             </Button>
@@ -53,7 +53,7 @@ export function Hero() {
               size="lg" 
               variant="outline" 
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              className="border-white/20 hover:bg-white/10 min-w-[160px] h-12 text-base font-medium"
+              className="border-input hover:bg-accent hover:text-accent-foreground min-w-[160px] h-12 text-base font-medium rounded-full bg-white/50 backdrop-blur-sm"
             >
               Contact Us
             </Button>
@@ -67,7 +67,7 @@ export function Hero() {
         animate={{ y: [0, 10, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
       >
-        <ArrowDown className="w-6 h-6" />
+        <ArrowDown className="w-6 h-6 opacity-50" />
       </motion.div>
     </section>
   );

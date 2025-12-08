@@ -12,7 +12,7 @@ export default function Home() {
       <Services />
       <Contact />
       
-      <footer className="py-8 border-t border-white/10 text-center text-sm text-muted-foreground bg-black">
+      <footer className="py-8 border-t border-border text-center text-sm text-muted-foreground bg-secondary/30">
         <div className="container mx-auto px-4">
           <p>&copy; {new Date().getFullYear()} World Operators LLC. All rights reserved.</p>
           <div className="flex justify-center gap-4 mt-4 text-xs text-muted-foreground/60">

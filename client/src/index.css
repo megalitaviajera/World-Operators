@@ -44,34 +44,65 @@
 }
 
 :root {
-  /* Dark Mode by Default for that "Crypto/AI" feel */
-  --background: 240 10% 3.9%;
+  /* Neutral Minimalist Light Mode */
+  --background: 40 20% 98%; /* Warm, almost white (Alabaster) */
+  --foreground: 0 0% 10%;   /* Soft Black */
+  
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 10%;
+  
+  --primary: 0 0% 10%;      /* Black for high contrast/luxury */
+  --primary-foreground: 0 0% 98%;
+  
+  --secondary: 40 10% 94%;  /* Light warm grey */
+  --secondary-foreground: 0 0% 10%;
+  
+  --muted: 40 10% 94%;
+  --muted-foreground: 0 0% 40%;
+  
+  --accent: 40 10% 90%;
+  --accent-foreground: 0 0% 10%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: 0 0% 10%;
+}
+
+.dark {
+  /* Neutral Minimalist Dark Mode - Slate/Charcoal */
+  --background: 220 10% 10%;
   --foreground: 0 0% 98%;
   
-  --card: 240 10% 3.9%;
+  --card: 220 10% 12%;
   --card-foreground: 0 0% 98%;
   
-  --popover: 240 10% 3.9%;
+  --popover: 220 10% 12%;
   --popover-foreground: 0 0% 98%;
   
-  --primary: 263 90% 65%; /* Vibrant Purple/Iris */
-  --primary-foreground: 210 40% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 0 0% 10%;
   
-  --secondary: 240 3.7% 15.9%;
+  --secondary: 220 10% 16%;
   --secondary-foreground: 0 0% 98%;
   
-  --muted: 240 3.7% 15.9%;
-  --muted-foreground: 240 5% 64.9%;
+  --muted: 220 10% 16%;
+  --muted-foreground: 220 10% 65%;
   
-  --accent: 240 3.7% 15.9%;
+  --accent: 220 10% 20%;
   --accent-foreground: 0 0% 98%;
   
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 0 0% 98%;
   
-  --border: 240 3.7% 15.9%;
-  --input: 240 3.7% 15.9%;
-  --ring: 263 90% 65%;
+  --border: 220 10% 20%;
+  --input: 220 10% 20%;
+  --ring: 0 0% 80%;
 }
 
 @layer base {
@@ -79,7 +110,7 @@
     @apply border-border;
   }
   body {
-    @apply font-sans antialiased bg-background text-foreground selection:bg-primary/30 selection:text-primary-foreground;
+    @apply font-sans antialiased bg-background text-foreground selection:bg-black/10 selection:text-black;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-display tracking-tight;
@@ -88,12 +119,12 @@
 
 @layer utilities {
   .glass {
-    @apply bg-black/30 backdrop-blur-md border border-white/10;
+    @apply bg-white/60 dark:bg-black/60 backdrop-blur-md border border-black/5 dark:border-white/10;
   }
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-linear-to-r from-white to-white/50;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-gray-900 to-gray-500 dark:from-white dark:to-gray-400;
   }
   .text-gradient-primary {
-    @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-purple-400;
+    @apply bg-clip-text text-transparent bg-linear-to-r from-gray-800 to-gray-500 dark:from-white dark:to-gray-400;
   }
 }
