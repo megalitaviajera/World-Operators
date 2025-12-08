@@ -4,7 +4,7 @@ import heroBg from "@assets/generated_images/neutral_minimal_architectural_textu
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen w-full flex flex-col pt-32 pb-64 px-4">
+    <section className="relative min-h-screen w-full flex flex-col pt-32 pb-32 px-4">
       {/* Editorial Content */}
       <div className="container mx-auto flex flex-col items-center justify-center flex-grow z-10 text-center">
         <motion.div
@@ -22,12 +22,12 @@ export function Hero() {
             Physical & Digital
           </h1>
           
-          <p className="text-lg md:text-xl font-light text-foreground/80 max-w-lg mx-auto leading-relaxed mb-24">
+          <p className="text-lg md:text-xl font-light text-foreground/80 max-w-lg mx-auto leading-relaxed mb-16">
             Elite brand ambassador services for Crypto & AI pioneers. <br className="hidden md:block"/>
             Smart vending solutions for modern spaces.
           </p>
 
-          <div className="w-[1px] h-32 bg-foreground/20 mx-auto" />
+          <div className="w-[1px] h-24 bg-foreground/20 mx-auto" />
         </motion.div>
       </div>
 
