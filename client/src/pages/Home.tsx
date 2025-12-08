@@ -20,7 +20,7 @@ export default function Home() {
             <span>•</span>
             <Link href="/terms" className="hover:text-primary transition-colors">Terms of Service</Link>
           </div>
-          <p className="mt-4 text-xs">Oakland, CA • <a href="https://worldoperators.xyz" className="hover:text-primary">worldoperators.xyz</a></p>
+          <p className="mt-4 text-xs">Oakland, CA • <a href="https://worldoperators.org" className="hover:text-primary">worldoperators.org</a></p>
         </div>
       </footer>
     </div>
