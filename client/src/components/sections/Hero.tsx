@@ -13,6 +13,10 @@ export function Hero() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-4xl"
         >
+          <span className="block text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-muted-foreground mb-8">
+            San Francisco - Silicon Valley
+          </span>
+
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-display leading-[0.9] mb-12 text-balance">
             <span className="italic font-light">Bridging</span> the <br/>
             Physical & Digital
